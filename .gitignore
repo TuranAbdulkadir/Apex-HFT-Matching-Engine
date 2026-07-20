@@ -1,0 +1,7 @@
+build/
+apex_hft
+apex_hft.exe
+*.o
+.vscode/
+.idea/
+.DS_Store
